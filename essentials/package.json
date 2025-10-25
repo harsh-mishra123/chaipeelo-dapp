@@ -1,0 +1,27 @@
+{
+  "name": "chaipeelo",
+  "version": "1.0.0",
+  "description": "A decentralized chai buying dApp",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "build": "cd ChaiPeelo && npm run build",
+    "build:frontend": "cd ChaiPeelo && npm run build",
+    "dev:frontend": "cd ChaiPeelo && npm run dev",
+    "deploy:localhost": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.js --network mainnet",
+    "node": "npx hardhat node"
+  },
+  "keywords": ["blockchain", "ethereum", "dapp", "chai", "smart-contract"],
+  "author": "ChaiPeelo Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
